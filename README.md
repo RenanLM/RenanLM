@@ -1,7 +1,8 @@
 ## Olá, bem vindo ao meu GitHub!🙋‍♂️🤝
 
   Eu sou Renan Lucas, formado no Curso Técnico Integrado em Informática no Instituto Federal de Educação, Ciência e Tecnologia do Ceará | Campus Fortaleza.
-  Tenho conhecimento em linguagem Python<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="height: 24px"/>, HTML <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="height: 24px"/>, CSS<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="height: 24px" /> e JavaScript<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="height: 24px"/> básico.
+  Atualmente cursando Bacharelado em Engenharia de Computação no Instituto Federal de Educação, Ciência e Tecnologia do Ceará | Campus Fortaleza.
+  Tenho conhecimentos em linguagens como, Python (com Flask) e IA integration, C/C++, Java, HTML, CSS e JavaScript, além de familiaridade com Git.
   
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=RenanLM&theme=dark&border_radius=5&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
