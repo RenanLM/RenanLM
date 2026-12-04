@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7F52FF&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o+%40+IFCE;Dev+Mobile+%26+Full+Stack+em+forma%C3%A7%C3%A3o;Kotlin+%E2%9D%A4%EF%B8%8F+%7C+FastAPI+%2B+React;Criando+um+jogo+mobile+nas+horas+vagas+%F0%9F%8E%AE" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7F52FF&center=true&vCenter=true&width=530&lines=Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o+%40+IFCE;Dev+Mobile+%26+Full+Stack+em+forma%C3%A7%C3%A3o;Kotlin+%E2%9D%A4%EF%B8%8F+%7C+FastAPI+%2B+React;Criando+um+jogo+mobile+nas+horas+vagas+%F0%9F%8E%AE" alt="Typing SVG"/>
 
 <a href="https://www.linkedin.com/in/renanlmoura"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mouraoficios@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -37,8 +37,9 @@ data class Renan(
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🎸 [Garage to Glory](https://github.com/RenanLM/REPO) | Jogo mobile de rock | Kotlin · KorGE |
+| 💽 [VinylCollection](https://github.com/RenanLM/VinylCollection) | App de coleção de discos | Kotlin |
 | 🏥 Plataforma de jornada do paciente | Sistema web na área da saúde | FastAPI · React |
+| 📖 [Grafo-Lab](https://github.com/RenanLM/grafo-lab) | App educacional sobre Grafos | React Native |
 
 ### 📊 Estatísticas
 
